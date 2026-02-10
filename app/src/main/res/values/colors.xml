@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Bitcoin -->
+    <color name="bitcoin_orange">#F7931A</color>
+    <color name="bitcoin_gold">#FFD700</color>
+    <color name="bitcoin_dark">#1A1A2E</color>
+    <color name="bitcoin_dark_secondary">#16213E</color>
+    <color name="bitcoin_gray">#E0E0E0</color>
+
+    <!-- Colores de la app -->
+    <color name="colorPrimary">#F7931A</color>
+    <color name="colorPrimaryDark">#C77515</color>
+    <color name="colorAccent">#FFD700</color>
+    <color name="colorBackground">#1A1A2E</color>
+    <color name="colorSurface">#16213E</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#E0E0E0</color>
+    <color name="colorError">#CF6679</color>
+
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Splash -->
+    <color name="splash_background">#1A1A2E</color>
+</resources>

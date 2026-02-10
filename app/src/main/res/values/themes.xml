@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema del SplashScreen -->
+    <style name="Theme.MyWallet.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_bitcoin</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.Matias_Poblete_20260209</item>
+    </style>
+
+    <!-- Tema base de la aplicación -->
+    <style name="Base.Theme.Matias_Poblete_20260209" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:statusBarColor">@color/bitcoin_dark</item>
+        <item name="android:navigationBarColor">@color/bitcoin_dark</item>
+    </style>
+
+    <style name="Theme.Matias_Poblete_20260209" parent="Base.Theme.Matias_Poblete_20260209" />
+
+</resources>
